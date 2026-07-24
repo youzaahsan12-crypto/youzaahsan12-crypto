@@ -10,8 +10,7 @@
 
 <br/><br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/youzaahsan?label=%20GitHub+Followers&style=for-the-badge&color=00d4ff&labelColor=0d0d1a&logo=github&logoColor=00d4ff)](https://github.com/youzaahsan)
-&nbsp;
+[![GitHub followers](https://img.shields.io/github/followers/youzaahsan12-crypto?label=GitHub%20Followers&style=for-the-badge&color=00d4ff&labelColor=0d0d1a&logo=github&logoColor=00d4ff)](https://github.com/youzaahsan12-crypto)
 ![Profile Views](https://komarev.com/ghpvc/?username=youzaahsan&label=%20Profile+Views&style=for-the-badge&color=7c3aed&labelColor=0d0d1a&logo=eye&logoColor=7c3aed)
 &nbsp;
 [![Email](https://img.shields.io/badge/%20youzaahsan12%40gmail.com-0d0d1a?style=for-the-badge&logo=gmail&logoColor=00d4ff)](mailto:youzaahsan12@gmail.com)

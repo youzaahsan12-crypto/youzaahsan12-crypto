@@ -1,283 +1,400 @@
-<!-- ============================================================ -->
-<!--                     AHSAN MANZOOR — README                   -->
-<!-- ============================================================ -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:050A14,60:0B1730,100:FF4D4D&text=AHSAN%20MANZOOR&fontColor=FFFFFF&fontSize=62&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%E2%80%A2%20FLUTTER%20ENGINEER%20%E2%80%A2%20UI%2FUX%20DESIGNER&descSize=16&descAlignY=60&descColor=00D4FF" width="100%" alt="Ahsan Manzoor header" />
-
-# AHSAN MANZOOR
-
-### FULL-STACK DEVELOPER • FLUTTER ENGINEER • UI/UX DESIGNER
-
-<a href="https://github.com/youzaahsan">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1200&color=00D4FF&background=050A1400&center=true&vCenter=true&width=640&height=48&lines=TOOLS+CHANGE.+CURIOSITY+DOESN'T.;I+build+products%2C+not+just+code.;Flutter+%7C+React+%7C+Node.js+%7C+Laravel;Open+to+Senior+Full-Time+Roles" alt="Typing lines" />
-</a>
-
-<br/>
-
-<table align="center">
-  <tr>
-    <td align="center" width="220">
-      <h2>16+</h2>
-      <sub><b>PROJECTS DELIVERED</b></sub>
-    </td>
-    <td align="center" width="220">
-      <h2>1+</h2>
-      <sub><b>YEAR EXPERIENCE</b></sub>
-    </td>
-    <td align="center" width="220">
-      <h2>18+</h2>
-      <sub><b>TECHNOLOGIES</b></sub>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=youzaahsan&label=PROFILE%20VIEWS&color=FF4D4D&style=for-the-badge&labelColor=050A14" alt="Profile views" />
-<a href="mailto:youzaahsan12@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-youzaahsan12%40gmail.com-00D4FF?style=for-the-badge&logo=gmail&logoColor=050A14&labelColor=050A14" alt="Email" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B14,40:0A1628,80:001F3F,100:0D1F3C&height=220&section=header&text=Ahsan%20Manzoor&fontSize=62&fontColor=00D4FF&fontAlignY=42&desc=Full-Stack%20Developer%20%E2%80%A2%20Flutter%20Engineer%20%E2%80%A2%20UI%2FUX%20Designer&descAlignY=63&descSize=16&animation=fadeIn&stroke=00D4FF&strokeWidth=0.8" />
 
 </div>
 
-<br/>
-
----
-
-<!-- ============================================================ -->
-<!--                      01 / MY ENGINE ROOM                     -->
-<!-- ============================================================ -->
-
-## `// 01 / MY ENGINE ROOM`
-
-# TOOLS CHANGE. CURIOSITY DOESN'T.
-
-> I architect and deliver end-to-end digital products — from scalable web backends to polished cross-platform mobile applications — with an unwavering focus on performance, user experience, and maintainable code. My work spans healthcare systems, e-commerce platforms, AI-driven tools, and interactive 3D experiences, giving me the breadth and depth to make an immediate senior-level contribution.
-
-<br/>
-
-<table>
-  <tr>
-    <td width="25%" valign="top">
-      <b><code>LANGUAGES</code></b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=dart,ts,js,php&theme=dark" alt="Dart, TypeScript, JavaScript, PHP" /><br/><br/>
-      <sub>Dart · TypeScript · JavaScript · PHP</sub>
-    </td>
-    <td width="25%" valign="top">
-      <b><code>FRONTEND &amp; RUNTIME</code></b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=flutter,react,nodejs,html,css&theme=dark" alt="Flutter, React, Node.js, HTML, CSS" /><br/><br/>
-      <sub>Flutter · React.js · Node.js · HTML · CSS</sub>
-    </td>
-    <td width="25%" valign="top">
-      <b><code>BACKEND, CLOUD &amp; AI</code></b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=laravel,firebase,mongodb,mysql,threejs&theme=dark" alt="Laravel, Firebase, MongoDB, MySQL, Three.js" /><br/><br/>
-      <sub>Laravel · Firebase · MongoDB · MySQL · Firestore · Three.js</sub>
-    </td>
-    <td width="25%" valign="top">
-      <b><code>TOOLS</code></b><br/><br/>
-      <img src="https://skillicons.dev/icons?i=figma,git,github,vscode,wordpress,bootstrap&theme=dark" alt="Figma, Git, GitHub, VS Code, WordPress, Bootstrap" /><br/><br/>
-      <sub>Figma · Git · GitHub · VS Code · WordPress · Bootstrap</sub>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
 <div align="center">
 
-### **CODE IS THE TOOL. IMPACT IS THE POINT.**
-
-</div>
-
----
-
-<!-- ============================================================ -->
-<!--                       02 / TOP MISSIONS                      -->
-<!-- ============================================================ -->
-
-## `// 02 / TOP MISSIONS`
-
-# SELECTED WORK
-
-<table>
-  <tr>
-    <td width="8%" align="center" valign="top"><h2><code>01</code></h2></td>
-    <td valign="top">
-      <h3>Online Book Shop</h3>
-      Complete book retail platform, mobile + web, real-time cart, wishlist, auth, revenue dashboard, daily sales tracking, admin panel.<br/><br/>
-      <img src="https://img.shields.io/badge/Flutter-050A14?style=flat-square&logo=flutter&logoColor=00D4FF&labelColor=050A14&color=00D4FF" alt="Flutter" />
-      <img src="https://img.shields.io/badge/Firebase-050A14?style=flat-square&logo=firebase&logoColor=00D4FF&labelColor=050A14&color=00D4FF" alt="Firebase" />
-      <img src="https://img.shields.io/badge/PHP-050A14?style=flat-square&logo=php&logoColor=00D4FF&labelColor=050A14&color=00D4FF" alt="PHP" />
-      <img src="https://img.shields.io/badge/MySQL-050A14?style=flat-square&logo=mysql&logoColor=00D4FF&labelColor=050A14&color=00D4FF" alt="MySQL" />
-    </td>
-  </tr>
-  <tr>
-    <td width="8%" align="center" valign="top"><h2><code>02</code></h2></td>
-    <td valign="top">
-      <h3>Interactive 3D Product Showcase</h3>
-      Immersive 3D showcase, real-time WebGL, lighting, camera control.<br/><br/>
-      <img src="https://img.shields.io/badge/Three.js-050A14?style=flat-square&logo=threedotjs&logoColor=00D4FF&labelColor=050A14&color=00D4FF" alt="Three.js" />
-      <img src="https://img.shields.io/badge/JavaScript-050A14?style=flat-square&logo=javascript&logoColor=00D4FF&labelColor=050A14&color=00D4FF" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/HTML5-050A14?style=flat-square&logo=html5&logoColor=00D4FF&labelColor=050A14&color=00D4FF" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-050A14?style=flat-square&logo=css3&logoColor=00D4FF&labelColor=050A14&color=00D4FF" alt="CSS3" />
-    </td>
-  </tr>
-  <tr>
-    <td width="8%" align="center" valign="top"><h2><code>03</code></h2></td>
-    <td valign="top">
-      <h3>Student Profile Dashboard React</h3>
-      Component-driven, type safety, dark/light theme, filtering.<br/><br/>
-      <img src="https://img.shields.io/badge/React-050A14?style=flat-square&logo=react&logoColor=00D4FF&labelColor=050A14&color=00D4FF" alt="React" />
-      <img src="https://img.shields.io/badge/TypeScript-050A14?style=flat-square&logo=typescript&logoColor=00D4FF&labelColor=050A14&color=00D4FF" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/CSS3-050A14?style=flat-square&logo=css3&logoColor=00D4FF&labelColor=050A14&color=00D4FF" alt="CSS3" />
-    </td>
-  </tr>
-  <tr>
-    <td width="8%" align="center" valign="top"><h2><code>04</code></h2></td>
-    <td valign="top">
-      <h3>Student Profile Dashboard Vanilla</h3>
-      Zero framework, semantic HTML, custom CSS, vanilla JS.<br/><br/>
-      <img src="https://img.shields.io/badge/HTML5-050A14?style=flat-square&logo=html5&logoColor=00D4FF&labelColor=050A14&color=00D4FF" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-050A14?style=flat-square&logo=css3&logoColor=00D4FF&labelColor=050A14&color=00D4FF" alt="CSS3" />
-      <img src="https://img.shields.io/badge/JavaScript-050A14?style=flat-square&logo=javascript&logoColor=00D4FF&labelColor=050A14&color=00D4FF" alt="JavaScript" />
-    </td>
-  </tr>
-  <tr>
-    <td width="8%" align="center" valign="top"><h2><code>05</code></h2></td>
-    <td valign="top">
-      <h3>Expense Tracker</h3>
-      Type-safe finance tracker, add/categorize/filter, real-time balance.<br/><br/>
-      <img src="https://img.shields.io/badge/TypeScript-050A14?style=flat-square&logo=typescript&logoColor=00D4FF&labelColor=050A14&color=00D4FF" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/HTML5-050A14?style=flat-square&logo=html5&logoColor=00D4FF&labelColor=050A14&color=00D4FF" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-050A14?style=flat-square&logo=css3&logoColor=00D4FF&labelColor=050A14&color=00D4FF" alt="CSS3" />
-    </td>
-  </tr>
-  <tr>
-    <td width="8%" align="center" valign="top"><h2><code>06</code></h2></td>
-    <td valign="top">
-      <h3>COVID Hospital-Patient Management System</h3>
-      Dual admin + patient dashboards, approval pipeline, data export.<br/><br/>
-      <img src="https://img.shields.io/badge/PHP-050A14?style=flat-square&logo=php&logoColor=00D4FF&labelColor=050A14&color=00D4FF" alt="PHP" />
-      <img src="https://img.shields.io/badge/MySQL-050A14?style=flat-square&logo=mysql&logoColor=00D4FF&labelColor=050A14&color=00D4FF" alt="MySQL" />
-    </td>
-  </tr>
-  <tr>
-    <td width="8%" align="center" valign="top"><h2><code>07</code></h2></td>
-    <td valign="top">
-      <h3>AI Tags &amp; Content Generator</h3>
-      SEO metadata, hashtags, content tags.<br/><br/>
-      <img src="https://img.shields.io/badge/PHP-050A14?style=flat-square&logo=php&logoColor=00D4FF&labelColor=050A14&color=00D4FF" alt="PHP" />
-      <img src="https://img.shields.io/badge/JavaScript-050A14?style=flat-square&logo=javascript&logoColor=00D4FF&labelColor=050A14&color=00D4FF" alt="JavaScript" />
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-### `ADDITIONAL PROJECTS`
-
-| # | PROJECT | TECHNOLOGIES |
-|:-:|:--------|:-------------|
-| 01 | **Watch Hub** | Flutter, Dart |
-| 02 | **Daraz Mobile Clone** | Flutter, Dart |
-| 03 | **Sports Website** | HTML, CSS, JS |
-| 04 | **PDF Converter** | TypeScript |
-| 05 | **WordPress Business Sites** | WordPress, Elementor |
-| 06 | **PHP CRUD System** | PHP, MySQL |
-| 07 | **Firebase Projects** | Firebase, Flutter, JS |
-| 08 | **MongoDB Projects** | MongoDB, Node.js |
-
----
-
-<!-- ============================================================ -->
-<!--                    03 / CURRENTLY BUILDING                   -->
-<!-- ============================================================ -->
-
-## `// 03 / CURRENTLY BUILDING`
-
-# IN THE WORKSHOP
-
-<table>
-  <tr>
-    <td width="10%" align="center"><h3><code>01</code></h3></td>
-    <td><b>Advanced Flutter architectures</b></td>
-  </tr>
-  <tr>
-    <td width="10%" align="center"><h3><code>02</code></h3></td>
-    <td><b>Scalable SaaS with Node.js &amp; MongoDB</b></td>
-  </tr>
-  <tr>
-    <td width="10%" align="center"><h3><code>03</code></h3></td>
-    <td><b>AI-powered features</b></td>
-  </tr>
-  <tr>
-    <td width="10%" align="center"><h3><code>04</code></h3></td>
-    <td><b>React + TypeScript systems</b></td>
-  </tr>
-  <tr>
-    <td width="10%" align="center"><h3><code>05</code></h3></td>
-    <td><b>Three.js &amp; 3D experiences</b></td>
-  </tr>
-</table>
-
----
-
-<!-- ============================================================ -->
-<!--                    04 / CONTRIBUTION VAULT                   -->
-<!-- ============================================================ -->
-
-## `// 04 / CONTRIBUTION VAULT`
-
-# GITHUB ACTIVITY
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=youzaahsan&theme=dark&background=050A14&ring=FF4D4D&fire=FF4D4D&currStreakLabel=00D4FF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=00D4FF&dates=8B98A9&border=1B2A47&hide_border=false" alt="GitHub contribution streak" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=youzaahsan&layout=compact&hide_border=false&bg_color=050A14&border_color=1B2A47&title_color=FF4D4D&text_color=FFFFFF&langs_count=8" alt="GitHub top languages" width="48%" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2600&pause=1000&color=00D4FF&center=true&vCenter=true&width=780&lines=%E2%96%B8+Full-Stack+Developer;%E2%96%B8+Flutter+%26+Mobile+Engineer;%E2%96%B8+UI%2FUX+Designer;%E2%96%B8+Architecting+Scalable+Digital+Products;%E2%96%B8+Open+to+Senior+Full-Time+Roles" alt="Typing Animation" />
 
 <br/><br/>
 
-<a href="https://github.com/youzaahsan">
-  <img src="https://img.shields.io/badge/GITHUB-youzaahsan-FF4D4D?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=050A14" alt="GitHub: youzaahsan" />
-</a>
-<a href="https://github.com/youzaahsan12-crypto">
-  <img src="https://img.shields.io/github/followers/youzaahsan12-crypto?label=FOLLOWERS&style=for-the-badge&logo=github&logoColor=00D4FF&color=00D4FF&labelColor=050A14" alt="GitHub followers" />
-</a>
+[![GitHub followers](https://img.shields.io/github/followers/youzaahsan12-crypto?label=GitHub%20Followers&style=for-the-badge&color=00d4ff&labelColor=0d0d1a&logo=github&logoColor=00d4ff)](https://github.com/youzaahsan12-crypto)
+![Profile Views](https://komarev.com/ghpvc/?username=youzaahsan&label=%20Profile+Views&style=for-the-badge&color=7c3aed&labelColor=0d0d1a&logo=eye&logoColor=7c3aed)
+&nbsp;
+[![Email](https://img.shields.io/badge/%20youzaahsan12%40gmail.com-0d0d1a?style=for-the-badge&logo=gmail&logoColor=00d4ff)](mailto:youzaahsan12@gmail.com)
 
 </div>
-
----
-
-<!-- ============================================================ -->
-<!--                   05 / START A CONVERSATION                  -->
-<!-- ============================================================ -->
-
-## `// 05 / START A CONVERSATION`
-
-<div align="center">
-
-# LET'S CONNECT. BUILD SOMETHING GREAT.
 
 <br/>
 
-<a href="https://linkedin.com/">
-  <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-00D4FF?style=for-the-badge&logo=linkedin&logoColor=050A14&labelColor=050A14" alt="LinkedIn" />
-</a>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" />
+
+## ⚡ Value Proposition
+
+<br/>
+
+> I **architect and deliver** end-to-end digital products — from scalable web backends to polished cross-platform mobile applications — with an unwavering focus on performance, user experience, and maintainable code.
+>
+> My work spans **healthcare systems**, **e-commerce platforms**, **AI-driven tools**, and **interactive 3D experiences**, giving me the breadth and depth to make an immediate senior-level contribution.
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" />
+
+## 📊 At a Glance
+
+<br/>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/💼_Experience-1%2B_Year_Professional-00d4ff?style=for-the-badge&labelColor=0d0d1a" />
 &nbsp;
-<a href="https://github.com/youzaahsan">
-  <img src="https://img.shields.io/badge/GITHUB-youzaahsan-FFFFFF?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=050A14" alt="GitHub" />
-</a>
+<img src="https://img.shields.io/badge/🚀_Projects-16%2B_Delivered-7c3aed?style=for-the-badge&labelColor=0d0d1a" />
 &nbsp;
-<a href="mailto:youzaahsan1@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-youzaahsan1%40gmail.com-FF4D4D?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=050A14" alt="Email" />
-</a>
+<img src="https://img.shields.io/badge/🛠️_Technologies-18%2B_Mastered-10b981?style=for-the-badge&labelColor=0d0d1a" />
 
 <br/><br/>
 
-**youzaahsan12@gmail.com • Senior Roles • Contract • Collaboration**
+<img src="https://img.shields.io/badge/📱_Mobile-Flutter_·_Dart_·_Firebase_(Android_%26_iOS)-0d0d1a?style=flat-square&color=001F3F" />
+&nbsp;
+<img src="https://img.shields.io/badge/🌐_Web-React.js_·_Node.js_·_Laravel_·_PHP-0d0d1a?style=flat-square&color=001F3F" />
+&nbsp;
+<img src="https://img.shields.io/badge/🗄️_Data-MongoDB_·_MySQL_·_Firestore-0d0d1a?style=flat-square&color=001F3F" />
+&nbsp;
+<img src="https://img.shields.io/badge/🎨_Design-Figma_·_UI%2FUX_·_Responsive-0d0d1a?style=flat-square&color=001F3F" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:FF4D4D,40:0B1730,100:050A14&reversal=false" width="100%" alt="Footer" />
+<br/>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" />
+
+## 🛠️ Tech Stack
+
+<br/>
+
+<div align="center">
+
+**— Mobile & Frontend —**
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,react,typescript,javascript,html,css&perline=7&theme=dark" />
+
+<br/><br/>
+
+**— Backend & Databases —**
+
+<img src="https://skillicons.dev/icons?i=nodejs,php,laravel,firebase,mongodb,mysql&perline=6&theme=dark" />
+
+<br/><br/>
+
+**— Tools & Design —**
+
+<img src="https://skillicons.dev/icons?i=figma,git,github,vscode,wordpress&perline=5&theme=dark" />
+
+<br/><br/>
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-1a1a1a?style=flat-square&logo=node.js&logoColor=68a063)
+![PHP](https://img.shields.io/badge/PHP-1a1a1a?style=flat-square&logo=php&logoColor=8892be)
+![Laravel](https://img.shields.io/badge/Laravel-1a1a1a?style=flat-square&logo=laravel&logoColor=FF2D20)
+![Firebase](https://img.shields.io/badge/Firebase-1a1a1a?style=flat-square&logo=firebase&logoColor=FFA000)
+![MongoDB](https://img.shields.io/badge/MongoDB-1a1a1a?style=flat-square&logo=mongodb&logoColor=4ea94b)
+![MySQL](https://img.shields.io/badge/MySQL-1a1a1a?style=flat-square&logo=mysql&logoColor=4479a1)
+![Three.js](https://img.shields.io/badge/Three.js-1a1a1a?style=flat-square&logo=three.js&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-1a1a1a?style=flat-square&logo=figma&logoColor=F24E1E)
+![WordPress](https://img.shields.io/badge/WordPress-1a1a1a?style=flat-square&logo=wordpress&logoColor=21759b)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-1a1a1a?style=flat-square&logo=bootstrap&logoColor=7952B3)
+
+</div>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" />
+
+## 🚀 Featured Projects
+
+<br/>
+
+<details open>
+<summary>
+<b>🛒 &nbsp;Online Book Shop — Full-Stack Mobile & Web Platform</b>
+&nbsp;&nbsp;<img src="https://img.shields.io/badge/★_Featured-00d4ff?style=flat-square&labelColor=0d0d1a"/>
+&nbsp;<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
+&nbsp;<img src="https://img.shields.io/badge/Firebase-1a1a1a?style=flat-square&logo=firebase&logoColor=FFA000"/>
+&nbsp;<img src="https://img.shields.io/badge/PHP-1a1a1a?style=flat-square&logo=php&logoColor=8892be"/>
+&nbsp;<img src="https://img.shields.io/badge/MySQL-1a1a1a?style=flat-square&logo=mysql&logoColor=4479a1"/>
+</summary>
+
+<br/>
+
+Designed and developed a **complete book retail platform** spanning both mobile and web — covering the full commerce lifecycle from product discovery to checkout.
+
+| Layer | What Was Built | Technical Depth |
+|:---:|:---|:---|
+| 📱 **Mobile** | Firebase-backed Flutter application | Real-time cart, wishlist, and authentication |
+| 🌐 **Web** | Full PHP/MySQL storefront | Revenue dashboard, daily sales tracking, admin panel |
+| 🎨 **UX** | Cross-platform design system | Consistent UI across Android, iOS, and web |
+
+&nbsp;&nbsp; 📱 Mobile App &nbsp;·&nbsp; 🌐 Web App
+
+<br/>
+</details>
+
+---
+
+<details open>
+<summary>
+<b>🎨 &nbsp;Interactive 3D Product Showcase Portfolio</b>
+&nbsp;&nbsp;<img src="https://img.shields.io/badge/★_Featured-00d4ff?style=flat-square&labelColor=0d0d1a"/>
+&nbsp;<img src="https://img.shields.io/badge/Three.js-1a1a1a?style=flat-square&logo=three.js&logoColor=white"/>
+&nbsp;<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+&nbsp;<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+&nbsp;<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+</summary>
+
+<br/>
+
+Developed an **immersive 3D product showcase** combining advanced WebGL rendering with smooth animation — demonstrating deep frontend engineering capability and premium UX design.
+
+| Layer | What Was Built | Technical Depth |
+|:---:|:---|:---|
+| 🔮 **3D Engine** | Real-time WebGL rendering | Three.js scene, lighting, camera control |
+| ✨ **Motion** | Fluid micro-interactions | CSS animation + JS event orchestration |
+| 🧠 **UX** | Premium portfolio experience | Memorable, differentiated frontend depth |
+
+&nbsp;&nbsp; 🔗 [View Repository: Interactive-3D-Product-Showcase-Portfolio](#)
+
+<br/>
+</details>
+
+---
+
+<details open>
+<summary>
+<b>🎓 &nbsp;Student Profile Dashboard — React.js & TypeScript</b>
+&nbsp;&nbsp;<img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB"/>
+&nbsp;<img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white"/>
+&nbsp;<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+</summary>
+
+<br/>
+
+Built a **fully component-driven React + TypeScript dashboard** — demonstrating clean architecture, strong typing discipline, state management, and responsive UI design at a production standard.
+
+| Layer | What Was Built | Technical Depth |
+|:---:|:---|:---|
+| ⚛️ **Frontend** | React + TypeScript SPA | Component-based architecture, full type safety |
+| 🎨 **UI** | Dark / light theme system | Dynamic theme switching, responsive layout |
+| 📋 **Data** | Student record management | Active/inactive status filtering, card-based UI |
+
+&nbsp;&nbsp; 🔗 [View Repository: Student-Profile-Dashboard-React.js-Project](#)
+
+<br/>
+</details>
+
+---
+
+<details open>
+<summary>
+<b>🎓 &nbsp;Student Profile Dashboard — HTML Vanilla Edition</b>
+&nbsp;&nbsp;<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+&nbsp;<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+&nbsp;<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+</summary>
+
+<br/>
+
+A **pure HTML/CSS/JS implementation** of the Student Profile Dashboard — built without frameworks to demonstrate strong fundamentals, DOM mastery, and layout precision without abstractions.
+
+| Layer | What Was Built | Technical Depth |
+|:---:|:---|:---|
+| 🏗️ **Structure** | Semantic HTML dashboard | Zero-dependency, framework-free architecture |
+| 🎨 **Styling** | Custom CSS layout system | Theme switching, responsive grid, card UI |
+| ⚙️ **Logic** | Vanilla JS interactions | Status filtering, dynamic DOM manipulation |
+
+&nbsp;&nbsp; 🔗 [View Repository: Student-Profile-Dashboard](#)
+
+<br/>
+</details>
+
+---
+
+<details open>
+<summary>
+<b>💰 &nbsp;Expense Tracker Application</b>
+&nbsp;&nbsp;<img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white"/>
+&nbsp;<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+&nbsp;<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+</summary>
+
+<br/>
+
+Built a **fully type-safe personal finance tracker** using TypeScript — demonstrating real-world application of strong typing, data modeling, and interactive UI state management.
+
+| Layer | What Was Built | Technical Depth |
+|:---:|:---|:---|
+| 🔒 **Type Safety** | Full TypeScript implementation | Strongly-typed data models, interfaces, enums |
+| 📊 **Core Logic** | Expense management engine | Add, categorize, filter, and summarize transactions |
+| 🎨 **UI** | Clean, interactive interface | Real-time balance updates, responsive layout |
+
+&nbsp;&nbsp; 🔗 [View Repository](#)
+
+<br/>
+</details>
+
+---
+
+<details open>
+<summary>
+<b>🏥 &nbsp;COVID Hospital-Patient Management System</b>
+&nbsp;&nbsp;<img src="https://img.shields.io/badge/PHP-1a1a1a?style=flat-square&logo=php&logoColor=8892be"/>
+&nbsp;<img src="https://img.shields.io/badge/MySQL-1a1a1a?style=flat-square&logo=mysql&logoColor=4479a1"/>
+</summary>
+
+<br/>
+
+Engineered a **hospital-grade management portal** serving both administrative staff and patients under a high-pressure operational context.
+
+| Layer | What Was Built | Technical Depth |
+|:---:|:---|:---|
+| 🏗️ **Architecture** | Dual-dashboard system | Separate admin and patient-facing portals |
+| ⚙️ **Workflow** | Approval pipeline engine | Vaccination requests, COVID test submissions |
+| 📊 **Reporting** | Data export system | Operational oversight and admin analytics |
+
+&nbsp;&nbsp; 🔗 [View Repository](#)
+
+<br/>
+</details>
+
+---
+
+<details open>
+<summary>
+<b>🤖 &nbsp;AI Tags & Content Generator</b>
+&nbsp;&nbsp;<img src="https://img.shields.io/badge/PHP-1a1a1a?style=flat-square&logo=php&logoColor=8892be"/>
+&nbsp;<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+</summary>
+
+<br/>
+
+Built an **AI-powered content automation tool** that generates SEO metadata, hashtags, and content tags — eliminating manual effort for content teams.
+
+| Layer | What Was Built | Technical Depth |
+|:---:|:---|:---|
+| 🤖 **AI Core** | Metadata generation engine | SEO tags, hashtags, and content automation |
+| 🖥️ **Interface** | Non-technical UX | Clean, single-screen tool design |
+| 🔍 **Pipeline** | End-to-end content workflow | Metadata optimization and tag generation |
+
+&nbsp;&nbsp; 🔗 [View Repository](#)
+
+<br/>
+</details>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" />
+
+## 📁 Additional Projects
+
+<br/>
+
+<div align="center">
+
+| &nbsp; | Project | Stack | Highlights |
+|:---:|:---|:---:|:---|
+| ⌚ | **Watch Hub** | `Flutter · Dart` | Premium watch e-commerce: listings, detail screens, cart |
+| 🛍️ | **Daraz Mobile Clone** | `Flutter · Dart` | Full marketplace UI: categories, product detail, cart |
+| ⚽ | **Sports Website** | `HTML · CSS · JS` | News portal: team info, match details, responsive layout |
+| 📄 | **PDF Converter** | `TypeScript` | Fast, clean PDF conversion with minimal interface |
+| 🌐 | **WordPress Business Sites** | `WordPress · Elementor` | SEO-optimized landing pages and business websites |
+| 📝 | **PHP CRUD System** | `PHP · MySQL` | Full record management: create, read, update, delete |
+| 🔥 | **Firebase Projects** | `Firebase · Flutter · JS` | Auth, Firestore, Realtime DB, and Cloud Storage |
+| 🍃 | **MongoDB Projects** | `MongoDB · Node.js` | Document modeling, aggregation pipelines, backend APIs |
+
+</div>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" />
+
+## 💡 Experience Highlights
+
+<br/>
+
+<div align="center">
+
+![Full-Stack](https://img.shields.io/badge/Full--Stack_Web_Development-0d0d1a?style=for-the-badge&logo=stackshare&logoColor=00d4ff)
+![Flutter](https://img.shields.io/badge/Cross--Platform_Mobile_(Flutter)-0d0d1a?style=for-the-badge&logo=flutter&logoColor=00d4ff)
+![React](https://img.shields.io/badge/React.js_%26_TypeScript-0d0d1a?style=for-the-badge&logo=react&logoColor=00d4ff)
+![E-Commerce](https://img.shields.io/badge/E--Commerce_Systems-0d0d1a?style=for-the-badge&logo=shopify&logoColor=00d4ff)
+![Healthcare](https://img.shields.io/badge/Healthcare_Applications-0d0d1a?style=for-the-badge&logo=redcross&logoColor=7c3aed)
+![API](https://img.shields.io/badge/API_Integration_%26_Backend_Architecture-0d0d1a?style=for-the-badge&logo=fastapi&logoColor=7c3aed)
+![3D](https://img.shields.io/badge/3D_%26_Interactive_Experiences_(Three.js)-0d0d1a?style=for-the-badge&logo=three.js&logoColor=7c3aed)
+![AI](https://img.shields.io/badge/AI--Powered_Tools_%26_Automation-0d0d1a?style=for-the-badge&logo=openai&logoColor=7c3aed)
+![Design](https://img.shields.io/badge/UI%2FUX_Design_(Figma)-0d0d1a?style=for-the-badge&logo=figma&logoColor=10b981)
+![WordPress](https://img.shields.io/badge/WordPress_%26_CMS_Development-0d0d1a?style=for-the-badge&logo=wordpress&logoColor=10b981)
+
+</div>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" />
+
+## 🔭 Currently Building
+
+<br/>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2000&pause=400&color=00D4FF&center=true&vCenter=true&width=800&lines=%E2%96%B8+Advanced+Flutter+architectures+%26+state+management+patterns;%E2%96%B8+Scalable+SaaS+platforms+with+Node.js+%26+MongoDB;%E2%96%B8+AI-powered+application+features+%26+automation+workflows;%E2%96%B8+React.js+%2B+TypeScript+component+systems+%26+performance+optimization;%E2%96%B8+Three.js+%26+immersive+3D+web+experiences" alt="Currently Building" />
+
+</div>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" />
+
+## 📈 GitHub Activity
+
+<br/>
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=youzaahsan&theme=github_dark" />
+
+<br/><br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=youzaahsan&theme=tokyonight&hide_border=true&background=0D0D1A&stroke=00D4FF&ring=00D4FF&fire=7C3AED&currStreakLabel=00D4FF&sideLabels=00D4FF&dates=475569&sideNums=e2e8f0&currStreakNum=00d4ff" />
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=youzaahsan&layout=compact&theme=tokyonight&bg_color=0D0D1A&border_color=00D4FF&title_color=00D4FF&text_color=e2e8f0" />
+
+</div>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" />
+
+## 🤝 Let's Connect
+
+<br/>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=1000&color=00D4FF&center=true&vCenter=true&width=740&lines=%E2%96%B8+Open+to+Senior+Full-Time+Roles;%E2%96%B8+Available+for+Contract+%26+Freelance+Work;%E2%96%B8+Ready+to+Build+Something+Impactful" alt="CTA Animation" />
+
+<br/><br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-0d0d1a?style=for-the-badge&logo=github&logoColor=00d4ff)](https://github.com/youzaahsan)
+&nbsp;&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d0d1a?style=for-the-badge&logo=linkedin&logoColor=00d4ff)](https://linkedin.com/)
+&nbsp;&nbsp;
+[![Email](https://img.shields.io/badge/Email_Me-0d0d1a?style=for-the-badge&logo=gmail&logoColor=00d4ff)](mailto:youzaahsan1@gmail.com)
+
+<br/><br/>
+
+```
+📬  youzaahsan12@gmail.com   ·   Senior Roles  ·  Contract  ·  Collaboration
+```
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1F3C,50:0A1628,100:050B14&height=130&section=footer&animation=fadeIn" />
+
+</div>
